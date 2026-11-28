@@ -4,7 +4,7 @@ Repositório dedicado aos estudos, exercícios e desafios desenvolvidos durante 
 
 
 O objetivo é consolidar conhecimentos no ecossistema da linguagem Java, desenvolver o raciocínio lógico e aprimorar habilidades de programação orientada a objetos, construindo uma base sólida para o desenvolvimento Back-end.
-
+---
 
 🎯 Objetivos de aprendizagem
 
@@ -17,3 +17,13 @@ Desenvolver aplicações utilizando Programação Orientada a Objetos (POO).
 Resolver desafios práticos de programação.
 
 Desenvolver boas práticas de código.
+
+---
+
+## 🛠️ Tecnologias e Linguagen
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=java,springboot" />
+  </a>
+</p>
