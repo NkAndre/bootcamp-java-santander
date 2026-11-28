@@ -29,7 +29,7 @@ Desenvolver boas práticas de código.
 </p>
 ---
 
-📚 Conteúdos estudados
+## 📚 Conteúdos estudados
 
 1. Fundamentos de Java
 
@@ -58,3 +58,21 @@ Pilares da POO
 Organização e estruturação de código
 
 Exercícios práticos
+
+3. Collections e Stream API
+
+Java Collections Framework
+
+Manipulação de coleções
+
+Stream API
+
+Operações com Streams
+
+4. Banco de Dados
+
+SQL
+
+MongoDB
+
+Conceitos de persistência de dados
