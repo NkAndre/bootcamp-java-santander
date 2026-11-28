@@ -94,9 +94,14 @@ Consolidar conhecimentos em Java, desenvolver o raciocínio lógico e adquirir e
 
 ---
 
-## Autor
+## Autor👨‍💻
 
-andre
+ ## André Santos
 
-LinkedIn: André Santos
+ ## me encontre aqui 
+ 
+  <p align="left">
+  <a href="https://www.linkedin.com/in/andre-santosdev/">
+    <img src="https://skillicons.dev/icons?i=linkedin" />
+  </a>
 
