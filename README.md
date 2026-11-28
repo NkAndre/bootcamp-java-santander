@@ -24,6 +24,6 @@ Desenvolver boas práticas de código.
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,springboot" />
+    <img src="https://skillicons.dev/icons?i=java,spring,mysql,mongodb" />
   </a>
 </p>
