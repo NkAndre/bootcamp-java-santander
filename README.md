@@ -82,3 +82,12 @@ Conceitos de persistência de dados
 Introdução ao Spring Boot
 
 Estudos sobre o ecossistema Spring
+---
+
+## 📂 Organização
+
+Os exercícios e exemplos estão organizados em diretórios dentro da pasta src, separados por assuntos e conceitos estudados.
+
+## 🎯 Objetivo
+
+Consolidar conhecimentos em Java, desenvolver o raciocínio lógico e adquirir experiência prática com ferramentas e tecnologias utilizadas no desenvolvimento de aplicações Back-end.
