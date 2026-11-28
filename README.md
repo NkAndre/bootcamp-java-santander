@@ -91,3 +91,12 @@ Os exercícios e exemplos estão organizados em diretórios dentro da pasta src,
 ## 🎯 Objetivo
 
 Consolidar conhecimentos em Java, desenvolver o raciocínio lógico e adquirir experiência prática com ferramentas e tecnologias utilizadas no desenvolvimento de aplicações Back-end.
+
+---
+
+## Autor
+
+andre
+
+LinkedIn: André Santos
+
