@@ -27,3 +27,34 @@ Desenvolver boas práticas de código.
     <img src="https://skillicons.dev/icons?i=java,spring,mysql,mongodb" />
   </a>
 </p>
+---
+
+📚 Conteúdos estudados
+
+1. Fundamentos de Java
+
+Variáveis e operadores
+
+Métodos
+
+Estruturas condicionais simples e compostas
+
+Condicionais encadeadas e ternárias
+
+Estruturas de repetição
+
+Controle de fluxo
+
+Switch Case
+
+Tratamento de exceções (Try/Catch)
+
+Debugging
+
+2. Programação Orientada a Objetos (POO)
+
+Pilares da POO
+
+Organização e estruturação de código
+
+Exercícios práticos
